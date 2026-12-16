@@ -153,6 +153,20 @@
         "multi-window",
         "desktop"
       ]
+    },
+    {
+      "id": "community.lang.ru-ru",
+      "repo": "cveloy102/reims-go-lang-ru-ru",
+      "kind": "locale",
+      "trust": "community",
+      "channel": "stable",
+      "tags": [
+        "locale",
+        "i18n",
+        "ru-RU",
+        "russian",
+        "Русский"
+      ]
     }
   ]
 }
