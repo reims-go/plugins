@@ -84,6 +84,20 @@
       ]
     },
     {
+      "id": "community.lang.pt-br",
+      "repo": "BirdRa1n/reims-go-lang-pt-br",
+      "kind": "locale",
+      "trust": "community",
+      "channel": "stable",
+      "tags": [
+        "locale",
+        "i18n",
+        "pt-BR",
+        "brazilian-portuguese",
+        "português"
+      ]
+    },
+    {
       "id": "yfl520.theme.wallpaper-studio",
       "repo": "yfl520/reims-theme-wallpaper-studio",
       "kind": "theme",
