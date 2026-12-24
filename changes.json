@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T14:10:54.460Z",
-  "plugin_count": 16,
+  "updated_at": "2026-12-24T14:20:21.305Z",
+  "plugin_count": 17,
   "withdrawn_count": 0,
   "entries": [
     {
@@ -99,6 +99,12 @@
       "version": "0.0.7",
       "channel": "stable",
       "sha256": "cad637141b0bda635a74e2ce9fa142ed04564b7f7bf125e32b9b2f8f18cb8a73"
+    },
+    {
+      "id": "opencore.assets",
+      "version": "1.0.4",
+      "channel": "stable",
+      "sha256": "ebc141c77d55cd3f2e5d4a966bdb29828f730dd3c5b0aba225f26b1928372435"
     }
   ]
 }
