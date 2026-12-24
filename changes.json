@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T16:04:40.358Z",
-  "plugin_count": 14,
+  "updated_at": "2026-12-24T14:10:54.460Z",
+  "plugin_count": 16,
   "withdrawn_count": 0,
   "entries": [
     {
@@ -27,6 +27,12 @@
       "version": "1.0.0",
       "channel": "stable",
       "sha256": "9e4dca0c87afd550e4988c33043d1437c4031ed0da279ac26d98425a76bb2157"
+    },
+    {
+      "id": "heo1113.lang.ko-kr",
+      "version": "0.3.0",
+      "channel": "stable",
+      "sha256": "08dd52355269e361c4c25b02e13c6d2cb36ce69bcfe7dccab14f3a2a3110e42d"
     },
     {
       "id": "abadx.lang.es-es",
@@ -66,15 +72,15 @@
     },
     {
       "id": "reims.goldengate",
-      "version": "0.1.0-alpha.9",
+      "version": "0.1.0-alpha.10",
       "channel": "alpha",
-      "sha256": "bacc6349db20fd1620c99ba8946dd48a9cdc440ea09b089f1807537c7516216e"
+      "sha256": "1bd81d80112217b46feb9418f3ed528b44cdd39a532046a630062e99b66ea20b"
     },
     {
       "id": "reims.coherence",
-      "version": "0.1.0-alpha.28",
+      "version": "0.1.0-alpha.29",
       "channel": "alpha",
-      "sha256": "809d6d83a8c7ddae3417410aea14d790ba89c9ae7f9e249f4e76b5a3f54dbbcf"
+      "sha256": "93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17"
     },
     {
       "id": "community.lang.ru-ru",
@@ -87,6 +93,12 @@
       "version": "0.1.0-alpha.1",
       "channel": "alpha",
       "sha256": "9a6cfadd91a3c62c9556fad2a8bcee71aae3aa1bf4848e9d3442ec330974c0d4"
+    },
+    {
+      "id": "instantr1chard.theme.cyberpunk",
+      "version": "0.0.7",
+      "channel": "stable",
+      "sha256": "cad637141b0bda635a74e2ce9fa142ed04564b7f7bf125e32b9b2f8f18cb8a73"
     }
   ]
 }

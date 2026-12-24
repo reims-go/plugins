@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T16:04:40.358Z",
+  "updated_at": "2026-12-24T14:10:54.460Z",
   "plugins": [
     {
       "id": "local.capture-shortcut",
@@ -69,7 +69,8 @@
         "mouse",
         "input"
       ],
-      "downloads": 250,
+      "stars": 1,
+      "downloads": 323,
       "updated_at": "2026-12-03T01:30:15Z"
     },
     {
@@ -131,8 +132,8 @@
         "ssh",
         "automation"
       ],
-      "stars": 2,
-      "downloads": 687,
+      "stars": 1,
+      "downloads": 861,
       "updated_at": "2026-12-02T15:08:25Z"
     },
     {
@@ -200,7 +201,7 @@
         "traditional-chinese",
         "繁體中文"
       ],
-      "downloads": 761,
+      "downloads": 872,
       "updated_at": "2026-12-04T14:11:37Z"
     },
     {
@@ -256,8 +257,69 @@
         "korean",
         "한국어"
       ],
-      "downloads": 1054,
+      "downloads": 1140,
       "updated_at": "2026-11-30T09:22:24Z"
+    },
+    {
+      "id": "heo1113.lang.ko-kr",
+      "version": "0.3.0",
+      "name": {
+        "en-US": "Korean Language Pack (Heo1113)",
+        "zh-CN": "韩语语言包 (Heo1113)",
+        "ko-KR": "한국어 언어팩 (Heo1113)"
+      },
+      "description": {
+        "en-US": "Korean translations for the Reims-Go interface, CLI and built-in plugins.",
+        "zh-CN": "为 Reims-Go 界面、命令行和内置插件提供韩语翻译。",
+        "ko-KR": "Reims-Go 화면과 명령줄, 내장 플러그인을 한국어로 표시합니다."
+      },
+      "publisher": "Heo1113",
+      "license": "Apache-2.0",
+      "channel": "stable",
+      "trust": "community",
+      "kind": "locale",
+      "tier": "L1",
+      "icon": {
+        "tone": "sky",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/><line x1=\"3\" y1=\"12\" x2=\"21\" y2=\"12\"/></svg>"
+      },
+      "homepage": "https://github.com/Heo1113/reims-go-lang-ko-kr",
+      "readme_url": "https://github.com/Heo1113/reims-go-lang-ko-kr#readme",
+      "engines": {
+        "reims-go": ">=0.3.0",
+        "pluginApi": "^1.0.0"
+      },
+      "download_url": "https://github.com/Heo1113/reims-go-lang-ko-kr/releases/download/heo1113-v0.3.0/heo1113.lang.ko-kr-0.3.0.zip",
+      "sha256": "08dd52355269e361c4c25b02e13c6d2cb36ce69bcfe7dccab14f3a2a3110e42d",
+      "size_bytes": 65375,
+      "changelog": {
+        "zh-CN": "Reims-Go v0.3.0의 화면, 명령줄, 내장 플러그인에 한국어 번역을 제공합니다. 기존 `custom.lang.ko-kr` 사용자는 새 팩을 설치하고 기존 팩을 끈 뒤 `heo1113.lang.ko-kr`을 켜 주세요. - 영문·중문 원문과 대조한 7개 사전의 2,033개 키를 모두 포함합니다. v0.2.15 대비 402개를 추가하고 87개를 제외했으며 원문이 바뀐 8개와 화면 경로 안내 6개를 수정했습니다.",
+        "en-US": "Reims-Go v0.3.0의 화면, 명령줄, 내장 플러그인에 한국어 번역을 제공합니다. 기존 `custom.lang.ko-kr` 사용자는 새 팩을 설치하고 기존 팩을 끈 뒤 `heo1113.lang.ko-kr`을 켜 주세요. - 영문·중문 원문과 대조한 7개 사전의 2,033개 키를 모두 포함합니다. v0.2.15 대비 402개를 추가하고 87개를 제외했으며 원문이 바뀐 8개와 화면 경로 안내 6개를 수정했습니다."
+      },
+      "releases": [
+        {
+          "version": "0.3.0",
+          "channel": "stable",
+          "download_url": "https://github.com/Heo1113/reims-go-lang-ko-kr/releases/download/heo1113-v0.3.0/heo1113.lang.ko-kr-0.3.0.zip",
+          "sha256": "08dd52355269e361c4c25b02e13c6d2cb36ce69bcfe7dccab14f3a2a3110e42d",
+          "size_bytes": 65375,
+          "published_at": "2026-12-21T10:55:01Z",
+          "changelog": {
+            "zh-CN": "Reims-Go v0.3.0의 화면, 명령줄, 내장 플러그인에 한국어 번역을 제공합니다. 기존 `custom.lang.ko-kr` 사용자는 새 팩을 설치하고 기존 팩을 끈 뒤 `heo1113.lang.ko-kr`을 켜 주세요. - 영문·중문 원문과 대조한 7개 사전의 2,033개 키를 모두 포함합니다. v0.2.15 대비 402개를 추가하고 87개를 제외했으며 원문이 바뀐 8개와 화면 경로 안내 6개를 수정했습니다.",
+            "en-US": "Reims-Go v0.3.0의 화면, 명령줄, 내장 플러그인에 한국어 번역을 제공합니다. 기존 `custom.lang.ko-kr` 사용자는 새 팩을 설치하고 기존 팩을 끈 뒤 `heo1113.lang.ko-kr`을 켜 주세요. - 영문·중문 원문과 대조한 7개 사전의 2,033개 키를 모두 포함합니다. v0.2.15 대비 402개를 추가하고 87개를 제외했으며 원문이 바뀐 8개와 화면 경로 안내 6개를 수정했습니다."
+          }
+        }
+      ],
+      "tags": [
+        "locale",
+        "i18n",
+        "ko-KR",
+        "korean",
+        "한국어",
+        "Heo1113"
+      ],
+      "downloads": 3,
+      "updated_at": "2026-12-21T10:55:01Z"
     },
     {
       "id": "abadx.lang.es-es",
@@ -311,7 +373,7 @@
         "spanish",
         "español"
       ],
-      "downloads": 214,
+      "downloads": 264,
       "updated_at": "2026-12-01T13:37:21Z"
     },
     {
@@ -402,7 +464,7 @@
         "arabic",
         "العربية"
       ],
-      "downloads": 139,
+      "downloads": 166,
       "updated_at": "2026-12-03T05:08:24Z"
     },
     {
@@ -458,7 +520,7 @@
         "brazilian-portuguese",
         "português"
       ],
-      "downloads": 5,
+      "downloads": 45,
       "updated_at": "2026-12-19T12:08:31Z"
     },
     {
@@ -528,7 +590,7 @@
         "动态壁纸",
         "交互主题"
       ],
-      "downloads": 537,
+      "downloads": 624,
       "updated_at": "2026-12-02T12:55:04Z"
     },
     {
@@ -594,7 +656,7 @@
         "macos"
       ],
       "stars": 6,
-      "downloads": 744,
+      "downloads": 963,
       "updated_at": "2026-12-03T02:10:00Z"
     },
     {
@@ -672,12 +734,12 @@
         "macos"
       ],
       "stars": 1,
-      "downloads": 1178,
+      "downloads": 1637,
       "updated_at": "2026-12-13T04:22:13Z"
     },
     {
       "id": "reims.goldengate",
-      "version": "0.1.0-alpha.9",
+      "version": "0.1.0-alpha.10",
       "name": {
         "en-US": "Golden Gate (macOS 27)",
         "zh-CN": "Golden Gate (macOS 27)"
@@ -705,14 +767,26 @@
       "permissions": [
         "ui:slot"
       ],
-      "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.9/reims.goldengate-0.1.0-alpha.9.zip",
-      "sha256": "bacc6349db20fd1620c99ba8946dd48a9cdc440ea09b089f1807537c7516216e",
-      "size_bytes": 7271264,
+      "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.10/reims.goldengate-0.1.0-alpha.10.zip",
+      "sha256": "1bd81d80112217b46feb9418f3ed528b44cdd39a532046a630062e99b66ea20b",
+      "size_bytes": 10677077,
       "changelog": {
-        "zh-CN": "**Full Changelog**: https://github.com/reiasu2/reims-goldengate/compare/v0.1.0-alpha.8...v0.1.0-alpha.9",
-        "en-US": "**Full Changelog**: https://github.com/reiasu2/reims-goldengate/compare/v0.1.0-alpha.8...v0.1.0-alpha.9"
+        "zh-CN": "适配 macOS 27.3。",
+        "en-US": "适配 macOS 27.3。"
       },
       "releases": [
+        {
+          "version": "0.1.0-alpha.10",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.10/reims.goldengate-0.1.0-alpha.10.zip",
+          "sha256": "1bd81d80112217b46feb9418f3ed528b44cdd39a532046a630062e99b66ea20b",
+          "size_bytes": 10677077,
+          "published_at": "2026-12-24T11:32:17Z",
+          "changelog": {
+            "zh-CN": "适配 macOS 27.3。",
+            "en-US": "适配 macOS 27.3。"
+          }
+        },
         {
           "version": "0.1.0-alpha.9",
           "channel": "alpha",
@@ -817,13 +891,13 @@
         "opencore",
         "experimental"
       ],
-      "stars": 4,
-      "downloads": 635,
-      "updated_at": "2026-12-09T05:55:45Z"
+      "stars": 5,
+      "downloads": 862,
+      "updated_at": "2026-12-24T11:32:17Z"
     },
     {
       "id": "reims.coherence",
-      "version": "0.1.0-alpha.28",
+      "version": "0.1.0-alpha.29",
       "name": {
         "en-US": "macOS Coherence",
         "zh-CN": "macOS 应用融合"
@@ -857,14 +931,26 @@
         "vm:read",
         "qmp:write"
       ],
-      "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.28/reims.coherence-0.1.0-alpha.28.zip",
-      "sha256": "809d6d83a8c7ddae3417410aea14d790ba89c9ae7f9e249f4e76b5a3f54dbbcf",
-      "size_bytes": 7199574,
+      "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.29/reims.coherence-0.1.0-alpha.29.zip",
+      "sha256": "93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17",
+      "size_bytes": 7210030,
       "changelog": {
-        "zh-CN": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.28.zip` - SHA-256: `809d6d83a8c7ddae3417410aea14d790ba89c9ae7f9e249f4e76b5a3f54dbbcf`",
-        "en-US": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.28.zip` - SHA-256: `809d6d83a8c7ddae3417410aea14d790ba89c9ae7f9e249f4e76b5a3f54dbbcf`"
+        "zh-CN": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.29.zip` - SHA-256: `93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17`",
+        "en-US": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.29.zip` - SHA-256: `93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17`"
       },
       "releases": [
+        {
+          "version": "0.1.0-alpha.29",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.29/reims.coherence-0.1.0-alpha.29.zip",
+          "sha256": "93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17",
+          "size_bytes": 7210030,
+          "published_at": "2026-12-24T04:49:43Z",
+          "changelog": {
+            "zh-CN": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.29.zip` - SHA-256: `93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17`",
+            "en-US": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.29.zip` - SHA-256: `93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17`"
+          }
+        },
         {
           "version": "0.1.0-alpha.28",
           "channel": "alpha",
@@ -933,9 +1019,9 @@
         "multi-window",
         "desktop"
       ],
-      "stars": 2,
-      "downloads": 1287,
-      "updated_at": "2026-12-12T06:44:13Z"
+      "stars": 3,
+      "downloads": 1684,
+      "updated_at": "2026-12-24T04:49:43Z"
     },
     {
       "id": "community.lang.ru-ru",
@@ -989,7 +1075,7 @@
         "russian",
         "Русский"
       ],
-      "downloads": 8,
+      "downloads": 72,
       "updated_at": "2026-12-16T22:38:02Z"
     },
     {
@@ -1053,8 +1139,68 @@
         "restore-point",
         "automation"
       ],
-      "downloads": 5,
+      "stars": 1,
+      "downloads": 56,
       "updated_at": "2026-12-13T00:53:41Z"
+    },
+    {
+      "id": "instantr1chard.theme.cyberpunk",
+      "version": "0.0.7",
+      "name": {
+        "zh-CN": "赛博朋克主题",
+        "en-US": "CyberPunk Theme"
+      },
+      "description": {
+        "zh-CN": "夜之城霓虹视觉语言，明暗双主题，高对比度、低开销，完整适配 Reims-Go UI 契约。",
+        "en-US": "Night City neon-noir visual language with light and dark schemes, high contrast and low overhead, fully aligned with the Reims-Go UI Contract."
+      },
+      "publisher": "instant-R1chard",
+      "license": "MIT",
+      "channel": "stable",
+      "trust": "community",
+      "kind": "theme",
+      "tier": "L1",
+      "icon": {
+        "tone": "amber",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\">\n  <path d=\"M3 4h18v4H3z\"/>\n  <path d=\"M5 12h14v8H5z\"/>\n  <path d=\"M9 16h6\"/>\n</svg>"
+      },
+      "homepage": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme",
+      "readme_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme#readme",
+      "engines": {
+        "reims-go": ">=0.3.1-alpha.0",
+        "pluginApi": ">=1.3.0",
+        "uiApi": ">=2.2.0"
+      },
+      "download_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme/releases/download/v0.0.7/reims-go-cyberpunk-theme-v0.0.7.zip",
+      "sha256": "cad637141b0bda635a74e2ce9fa142ed04564b7f7bf125e32b9b2f8f18cb8a73",
+      "size_bytes": 11765,
+      "changelog": {
+        "zh-CN": "CyberPunk L1 theme v0.0.7 for Reims-Go. Light/dark schemes, 3 accent presets, custom wallpaper support (replace assets/wallpaper.jpg), UI Contract 2.2.0.",
+        "en-US": "CyberPunk L1 theme v0.0.7 for Reims-Go. Light/dark schemes, 3 accent presets, custom wallpaper support (replace assets/wallpaper.jpg), UI Contract 2.2.0."
+      },
+      "releases": [
+        {
+          "version": "0.0.7",
+          "channel": "stable",
+          "download_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme/releases/download/v0.0.7/reims-go-cyberpunk-theme-v0.0.7.zip",
+          "sha256": "cad637141b0bda635a74e2ce9fa142ed04564b7f7bf125e32b9b2f8f18cb8a73",
+          "size_bytes": 11765,
+          "published_at": "2026-12-23T15:56:43Z",
+          "changelog": {
+            "zh-CN": "CyberPunk L1 theme v0.0.7 for Reims-Go. Light/dark schemes, 3 accent presets, custom wallpaper support (replace assets/wallpaper.jpg), UI Contract 2.2.0.",
+            "en-US": "CyberPunk L1 theme v0.0.7 for Reims-Go. Light/dark schemes, 3 accent presets, custom wallpaper support (replace assets/wallpaper.jpg), UI Contract 2.2.0."
+          }
+        }
+      ],
+      "tags": [
+        "theme",
+        "cyberpunk",
+        "dark",
+        "light",
+        "赛博朋克"
+      ],
+      "downloads": 4,
+      "updated_at": "2026-12-23T15:56:43Z"
     }
   ],
   "withdrawn": []
