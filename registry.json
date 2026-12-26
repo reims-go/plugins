@@ -237,6 +237,48 @@
         "download",
         "mirror"
       ]
+    },
+    {
+      "id": "community.lang.fa-ir",
+      "repo": "XiaoLiu-Builder/reims-lang-fa-ir",
+      "kind": "locale",
+      "trust": "community",
+      "channel": "alpha",
+      "tags": [
+        "locale",
+        "i18n",
+        "fa-IR",
+        "persian",
+        "فارسی"
+      ]
+    },
+    {
+      "id": "community.theme.aurora-ink",
+      "repo": "XiaoLiu-Builder/reims-theme-aurora-ink",
+      "kind": "theme",
+      "trust": "community",
+      "channel": "alpha",
+      "tags": [
+        "theme",
+        "aurora",
+        "ink",
+        "dark",
+        "color"
+      ]
+    },
+    {
+      "id": "community.tool.vm-inspector",
+      "repo": "XiaoLiu-Builder/reims-tool-vm-inspector",
+      "kind": "tool",
+      "trust": "community",
+      "channel": "alpha",
+      "tags": [
+        "vm",
+        "inspector",
+        "diagnostics",
+        "read-only",
+        "status"
+      ]
     }
   ]
 }
