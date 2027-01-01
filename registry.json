@@ -293,6 +293,20 @@
         "read-only",
         "status"
       ]
+    },
+    {
+      "id": "hinatamaxxx.mac-instant",
+      "repo": "hinatamaxxx/reims-mac-instant",
+      "kind": "tool",
+      "trust": "community",
+      "channel": "stable",
+      "tags": [
+        "macos",
+        "standby",
+        "instant-boot",
+        "productivity",
+        "qmp"
+      ]
     }
   ]
 }
