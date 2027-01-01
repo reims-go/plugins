@@ -293,6 +293,20 @@
         "read-only",
         "status"
       ]
+    },
+    {
+      "id": "hinatamaxxx.network.fastnat",
+      "repo": "hinatamaxxx/reims-plugin-fastnat",
+      "kind": "tool",
+      "trust": "community",
+      "channel": "alpha",
+      "tags": [
+        "network",
+        "nat",
+        "gvisor",
+        "dhcp",
+        "dns"
+      ]
     }
   ]
 }
