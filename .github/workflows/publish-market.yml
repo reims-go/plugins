@@ -1,0 +1,126 @@
+name: Publish Market Index
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - '.github/workflows/publish-market.yml'
+      - 'registry.json'
+      - 'withdrawn.json'
+      - 'scripts/**'
+  # Picks up new releases of plugins that are already listed.
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-market-index
+  cancel-in-progress: false
+
+jobs:
+  # Reads third-party plugin archives, so it only gets a read-only token.
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout plugins repo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Checkout Reims-Go CLI source
+        uses: actions/checkout@v4
+        with:
+          repository: Nwflower/Reims-Go
+          ref: main
+          path: reims-go
+          persist-credentials: false
+
+      - name: Setup Go from Reims-Go go.mod
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: reims-go/go.mod
+          cache: false
+
+      - name: Build headless reims-go CLI
+        run: |
+          cd reims-go
+          mkdir -p cmd/reims-doctor
+          cat <<'EOF' > cmd/reims-doctor/main.go
+          package main
+
+          import (
+            "os"
+            "github.com/Nwflower/reims-go/internal/cli"
+          )
+
+          func main() {
+            os.Exit(cli.Main(os.Args[1:]))
+          }
+          EOF
+          CGO_ENABLED=0 go build -o "$GITHUB_WORKSPACE/reims-go-cli" ./cmd/reims-doctor
+
+      - name: Build market index
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REIMS_GO_PLATFORM: windows-x64
+        run: node scripts/build-index.mjs --reims-bin ./reims-go-cli --out-dir dist
+
+      - name: Upload market index
+        uses: actions/upload-artifact@v4
+        with:
+          name: market-index
+          path: |
+            dist/index.json
+            dist/changes.json
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout dist branch
+        uses: actions/checkout@v4
+        with:
+          ref: dist
+          path: published
+
+      - name: Download market index
+        uses: actions/download-artifact@v4
+        with:
+          name: market-index
+          path: built
+
+      - name: Publish when the content changed
+        run: |
+          set -euo pipefail
+          same() { [ "$(jq -S 'del(.updated_at)' "built/$1")" = "$(jq -S 'del(.updated_at)' "published/$1")" ]; }
+          if same index.json && same changes.json; then
+            echo "Market index is already up to date." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cp built/index.json built/changes.json published/
+          cd published
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.json changes.json
+          git commit -m "chore(dist): publish market index $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push origin HEAD:dist
+          for file in index.json changes.json; do
+            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@dist/$file" > /dev/null ||
+              echo "::warning::jsDelivr cache for $file was not purged; it refreshes on its own later."
+          done
+          echo "Published $(jq '.plugins | length' index.json) plugins." | tee -a "$GITHUB_STEP_SUMMARY"
