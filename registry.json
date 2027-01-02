@@ -293,6 +293,52 @@
         "read-only",
         "status"
       ]
+    },
+    {
+      "id": "reims-go.theme.aero",
+      "repo": "huangjinkun2006/reims-theme-aero",
+      "kind": "theme",
+      "trust": "community",
+      "channel": "stable",
+      "tags": [
+        "theme",
+        "aero",
+        "glass",
+        "modern",
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "reims-go.theme.ubuntu",
+      "repo": "huangjinkun2006/reims-theme-ubuntu",
+      "kind": "theme",
+      "trust": "community",
+      "channel": "stable",
+      "tags": [
+        "theme",
+        "ubuntu",
+        "yaru",
+        "orange",
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "reims-go.theme.macintosh",
+      "repo": "huangjinkun2006/reims-theme-macintosh",
+      "kind": "theme",
+      "trust": "community",
+      "channel": "stable",
+      "tags": [
+        "theme",
+        "macintosh",
+        "classic",
+        "retro",
+        "pixel",
+        "light",
+        "dark"
+      ]
     }
   ]
 }
