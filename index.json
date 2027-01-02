@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T14:20:21.305Z",
+  "updated_at": "2027-01-02T11:11:56.741Z",
   "plugins": [
     {
       "id": "local.capture-shortcut",
@@ -70,7 +70,7 @@
         "input"
       ],
       "stars": 1,
-      "downloads": 323,
+      "downloads": 437,
       "updated_at": "2026-12-03T01:30:15Z"
     },
     {
@@ -132,8 +132,8 @@
         "ssh",
         "automation"
       ],
-      "stars": 1,
-      "downloads": 861,
+      "stars": 2,
+      "downloads": 1183,
       "updated_at": "2026-12-02T15:08:25Z"
     },
     {
@@ -201,7 +201,7 @@
         "traditional-chinese",
         "繁體中文"
       ],
-      "downloads": 872,
+      "downloads": 1023,
       "updated_at": "2026-12-04T14:11:37Z"
     },
     {
@@ -257,7 +257,7 @@
         "korean",
         "한국어"
       ],
-      "downloads": 1140,
+      "downloads": 1266,
       "updated_at": "2026-11-30T09:22:24Z"
     },
     {
@@ -318,7 +318,7 @@
         "한국어",
         "Heo1113"
       ],
-      "downloads": 3,
+      "downloads": 37,
       "updated_at": "2026-12-21T10:55:01Z"
     },
     {
@@ -373,7 +373,7 @@
         "spanish",
         "español"
       ],
-      "downloads": 264,
+      "downloads": 322,
       "updated_at": "2026-12-01T13:37:21Z"
     },
     {
@@ -464,7 +464,7 @@
         "arabic",
         "العربية"
       ],
-      "downloads": 166,
+      "downloads": 210,
       "updated_at": "2026-12-03T05:08:24Z"
     },
     {
@@ -520,19 +520,19 @@
         "brazilian-portuguese",
         "português"
       ],
-      "downloads": 45,
+      "downloads": 96,
       "updated_at": "2026-12-19T12:08:31Z"
     },
     {
       "id": "yfl520.theme.wallpaper-studio",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "name": {
         "zh-CN": "动态壁纸工坊",
         "en-US": "Wallpaper Studio"
       },
       "description": {
-        "zh-CN": "可交互的动态壁纸主题：导入本机图片、GIF 与 MP4/WebM 视频作为窗口背景，支持定时轮播、实时调节背景遮罩与卡片不透明度，虚拟机运行时自动暂停视频以节省资源",
-        "en-US": "Interactive wallpaper theme: use local images, GIFs, and MP4/WebM videos as the window background, with slideshow, live dimming and card opacity controls, and automatic video pause while a VM is running"
+        "zh-CN": "本地动态壁纸、虚拟机专属与昼夜背景、智能节能、收藏与备份恢复",
+        "en-US": "Local animated wallpapers, per-VM and light/dark profiles, smart playback, favorites and backups"
       },
       "publisher": "yfl520",
       "license": "Apache-2.0",
@@ -543,20 +543,33 @@
       "homepage": "https://github.com/yfl520/reims-theme-wallpaper-studio",
       "readme_url": "https://github.com/yfl520/reims-theme-wallpaper-studio#readme",
       "engines": {
+        "reims-go": ">=0.3.1",
         "pluginApi": "^1.0.0",
         "uiApi": "^2.0.0"
       },
       "permissions": [
         "ui:script"
       ],
-      "download_url": "https://github.com/yfl520/reims-theme-wallpaper-studio/releases/download/v1.1.0/yfl520.theme.wallpaper-studio-1.1.0.zip",
-      "sha256": "f2af730f8701964e3becbdf826cba112b9b38f76f146b02ca00cf0db82a0000d",
-      "size_bytes": 29496,
+      "download_url": "https://github.com/yfl520/reims-theme-wallpaper-studio/releases/download/v1.1.1/yfl520.theme.wallpaper-studio-1.1.1.zip",
+      "sha256": "2948856dce176f0706b56f96222b5b5a15cc7805bb9e135cbc196d9078982e7a",
+      "size_bytes": 5154789,
       "changelog": {
-        "zh-CN": "SHA-256: `f2af730f8701964e3becbdf826cba112b9b38f76f146b02ca00cf0db82a0000d`",
-        "en-US": "SHA-256: `f2af730f8701964e3becbdf826cba112b9b38f76f146b02ca00cf0db82a0000d`"
+        "zh-CN": "新增「竹林书房」昼夜壁纸，随客户端外观切换，适配虚拟机工作台。 支持为虚拟机单独设置壁纸、收藏与轮播、备份与恢复。 优化本地文件多选导入，修复拖动不透明度滑块时部分控件未同步变化的问题。",
+        "en-US": "新增「竹林书房」昼夜壁纸，随客户端外观切换，适配虚拟机工作台。 支持为虚拟机单独设置壁纸、收藏与轮播、备份与恢复。 优化本地文件多选导入，修复拖动不透明度滑块时部分控件未同步变化的问题。"
       },
       "releases": [
+        {
+          "version": "1.1.1",
+          "channel": "stable",
+          "download_url": "https://github.com/yfl520/reims-theme-wallpaper-studio/releases/download/v1.1.1/yfl520.theme.wallpaper-studio-1.1.1.zip",
+          "sha256": "2948856dce176f0706b56f96222b5b5a15cc7805bb9e135cbc196d9078982e7a",
+          "size_bytes": 5154789,
+          "published_at": "2026-12-27T09:00:40Z",
+          "changelog": {
+            "zh-CN": "新增「竹林书房」昼夜壁纸，随客户端外观切换，适配虚拟机工作台。 支持为虚拟机单独设置壁纸、收藏与轮播、备份与恢复。 优化本地文件多选导入，修复拖动不透明度滑块时部分控件未同步变化的问题。",
+            "en-US": "新增「竹林书房」昼夜壁纸，随客户端外观切换，适配虚拟机工作台。 支持为虚拟机单独设置壁纸、收藏与轮播、备份与恢复。 优化本地文件多选导入，修复拖动不透明度滑块时部分控件未同步变化的问题。"
+          }
+        },
         {
           "version": "1.1.0",
           "channel": "stable",
@@ -590,8 +603,8 @@
         "动态壁纸",
         "交互主题"
       ],
-      "downloads": 624,
-      "updated_at": "2026-12-02T12:55:04Z"
+      "downloads": 785,
+      "updated_at": "2026-12-27T09:00:40Z"
     },
     {
       "id": "reimscommunity.usb-passthrough",
@@ -655,8 +668,8 @@
         "iphone",
         "macos"
       ],
-      "stars": 6,
-      "downloads": 963,
+      "stars": 7,
+      "downloads": 1395,
       "updated_at": "2026-12-03T02:10:00Z"
     },
     {
@@ -734,12 +747,12 @@
         "macos"
       ],
       "stars": 1,
-      "downloads": 1637,
+      "downloads": 2342,
       "updated_at": "2026-12-13T04:22:13Z"
     },
     {
       "id": "reims.goldengate",
-      "version": "0.1.0-alpha.10",
+      "version": "0.1.0-alpha.13",
       "name": {
         "en-US": "Golden Gate (macOS 27)",
         "zh-CN": "Golden Gate (macOS 27)"
@@ -767,14 +780,50 @@
       "permissions": [
         "ui:slot"
       ],
-      "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.10/reims.goldengate-0.1.0-alpha.10.zip",
-      "sha256": "1bd81d80112217b46feb9418f3ed528b44cdd39a532046a630062e99b66ea20b",
-      "size_bytes": 10677077,
+      "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.13/reims.goldengate-0.1.0-alpha.13.zip",
+      "sha256": "29267f856c128beec4a7a09dc7ef0a2cfa4c60b97ce21345a274df401d50baf1",
+      "size_bytes": 10701214,
       "changelog": {
-        "zh-CN": "适配 macOS 27.3。",
-        "en-US": "适配 macOS 27.3。"
+        "zh-CN": "- 修复虚拟机正常关机或 QEMU 意外退出后，面板仍显示「运行中」的问题。 - 确认停机后，自动清除启动成功提示，恢复「锁定启动」和「修复引导」按钮。 - 切回面板时立即检查状态。虚拟机暂停时显示「已暂停」，并禁用启动和修复按钮。",
+        "en-US": "- 修复虚拟机正常关机或 QEMU 意外退出后，面板仍显示「运行中」的问题。 - 确认停机后，自动清除启动成功提示，恢复「锁定启动」和「修复引导」按钮。 - 切回面板时立即检查状态。虚拟机暂停时显示「已暂停」，并禁用启动和修复按钮。"
       },
       "releases": [
+        {
+          "version": "0.1.0-alpha.13",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.13/reims.goldengate-0.1.0-alpha.13.zip",
+          "sha256": "29267f856c128beec4a7a09dc7ef0a2cfa4c60b97ce21345a274df401d50baf1",
+          "size_bytes": 10701214,
+          "published_at": "2026-12-29T17:39:30Z",
+          "changelog": {
+            "zh-CN": "- 修复虚拟机正常关机或 QEMU 意外退出后，面板仍显示「运行中」的问题。 - 确认停机后，自动清除启动成功提示，恢复「锁定启动」和「修复引导」按钮。 - 切回面板时立即检查状态。虚拟机暂停时显示「已暂停」，并禁用启动和修复按钮。",
+            "en-US": "- 修复虚拟机正常关机或 QEMU 意外退出后，面板仍显示「运行中」的问题。 - 确认停机后，自动清除启动成功提示，恢复「锁定启动」和「修复引导」按钮。 - 切回面板时立即检查状态。虚拟机暂停时显示「已暂停」，并禁用启动和修复按钮。"
+          }
+        },
+        {
+          "version": "0.1.0-alpha.12",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.12/reims.goldengate-0.1.0-alpha.12.zip",
+          "sha256": "ee8e7f794c39547cbac4c7cdba0f7827d612d0fa5482216d2778661dc3b0c200",
+          "size_bytes": 10697217,
+          "published_at": "2026-12-29T17:07:25Z",
+          "changelog": {
+            "zh-CN": "- 修复 WHPX 下供体 SATA 掉盘问题（#14）。 - 修复 NVMe 供体缺少 SATA 总线导致的构建失败（#15）。 - 增加供体崩溃检测和 SSH 失联处理。",
+            "en-US": "- 修复 WHPX 下供体 SATA 掉盘问题（#14）。 - 修复 NVMe 供体缺少 SATA 总线导致的构建失败（#15）。 - 增加供体崩溃检测和 SSH 失联处理。"
+          }
+        },
+        {
+          "version": "0.1.0-alpha.11",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.11/reims.goldengate-0.1.0-alpha.11.zip",
+          "sha256": "3010a367f5e1d40c05f3f93f43d850d620cb66b33bc096e8f26b181ad79c0b75",
+          "size_bytes": 10690244,
+          "published_at": "2026-12-25T08:41:02Z",
+          "changelog": {
+            "zh-CN": "新增快捷导入，保留 macOS 27.2.1 支持。新制 27.3 系统盘已修复 Safari，已有引导保持不变。Chrome 报错 6 请使用 `Chrome-27.3.zip`。 **macOS 27.3（`26C62`）** 登录 iCloud 时可能提示「发生未知错误」，并反复要求验证 Apple 账户。 Quick Import and a Safari fix for new macOS 27.3 builds. Existing VMs stay unch...",
+            "en-US": "新增快捷导入，保留 macOS 27.2.1 支持。新制 27.3 系统盘已修复 Safari，已有引导保持不变。Chrome 报错 6 请使用 `Chrome-27.3.zip`。 **macOS 27.3（`26C62`）** 登录 iCloud 时可能提示「发生未知错误」，并反复要求验证 Apple 账户。 Quick Import and a Safari fix for new macOS 27.3 builds. Existing VMs stay unch..."
+          }
+        },
         {
           "version": "0.1.0-alpha.10",
           "channel": "alpha",
@@ -858,30 +907,6 @@
             "zh-CN": "> [!WARNING] > **【实验测试版 · 可用性较低】** 本插件面向实验性 x86-64 macOS 27.2.1 Golden Gate（`26B131`）环境，仅供尝鲜与测试，暂不建议日常或生产使用。当前版本需严格匹配构建环境、`≥ 120 GiB` 可用磁盘空间与兼容的 `reims-vgpu` 运行时。 本次更新面向公开版 `Reims-Go`（`pluginApi ^1.2.0`、`uiApi ^2.1.0`、`bridgeApi ^1.0.0`，...",
             "en-US": "> [!WARNING] > **【实验测试版 · 可用性较低】** 本插件面向实验性 x86-64 macOS 27.2.1 Golden Gate（`26B131`）环境，仅供尝鲜与测试，暂不建议日常或生产使用。当前版本需严格匹配构建环境、`≥ 120 GiB` 可用磁盘空间与兼容的 `reims-vgpu` 运行时。 本次更新面向公开版 `Reims-Go`（`pluginApi ^1.2.0`、`uiApi ^2.1.0`、`bridgeApi ^1.0.0`，..."
           }
-        },
-        {
-          "version": "0.1.0-alpha.2",
-          "channel": "alpha",
-          "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.2/reims.goldengate-0.1.0-alpha.2.zip",
-          "sha256": "8d7b75c4b6f365e05443128eb018b2ec16b5084c24cb1a0d00648647dc0c737f",
-          "size_bytes": 7407765,
-          "published_at": "2026-12-04T17:36:58Z",
-          "changelog": {
-            "zh-CN": "> ⚠️ **实验测试版（Alpha）· 当前可用性较低，仅供尝鲜与开发者测试，暂不建议用于日常使用或生产环境。** > > ⚠️ **Experimental Alpha · Low Usability — for testing and tinkering only; not recommended for daily or production use.**",
-            "en-US": "> ⚠️ **实验测试版（Alpha）· 当前可用性较低，仅供尝鲜与开发者测试，暂不建议用于日常使用或生产环境。** > > ⚠️ **Experimental Alpha · Low Usability — for testing and tinkering only; not recommended for daily or production use.**"
-          }
-        },
-        {
-          "version": "0.1.0-alpha.1",
-          "channel": "alpha",
-          "download_url": "https://github.com/reiasu2/reims-goldengate/releases/download/v0.1.0-alpha.1/reims.goldengate-0.1.0-alpha.1.zip",
-          "sha256": "34eedebab3a1df0c7b309d1573b552a52693a756b879c7a35fb9ddc33c46fc63",
-          "size_bytes": 7400364,
-          "published_at": "2026-12-04T14:50:42Z",
-          "changelog": {
-            "zh-CN": "> ⚠️ **实验测试版（Alpha）· 当前可用性较低，仅供尝鲜与开发者测试，暂不建议用于日常使用或生产环境。** > > ⚠️ **Experimental Alpha · Low Usability — for testing and tinkering only; not recommended for daily or production use.**",
-            "en-US": "> ⚠️ **实验测试版（Alpha）· 当前可用性较低，仅供尝鲜与开发者测试，暂不建议用于日常使用或生产环境。** > > ⚠️ **Experimental Alpha · Low Usability — for testing and tinkering only; not recommended for daily or production use.**"
-          }
         }
       ],
       "tags": [
@@ -891,13 +916,13 @@
         "opencore",
         "experimental"
       ],
-      "stars": 5,
-      "downloads": 862,
-      "updated_at": "2026-12-24T11:32:17Z"
+      "stars": 8,
+      "downloads": 1179,
+      "updated_at": "2026-12-29T17:39:30Z"
     },
     {
       "id": "reims.coherence",
-      "version": "0.1.0-alpha.29",
+      "version": "0.1.0-alpha.31",
       "name": {
         "en-US": "macOS Coherence",
         "zh-CN": "macOS 应用融合"
@@ -931,14 +956,38 @@
         "vm:read",
         "qmp:write"
       ],
-      "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.29/reims.coherence-0.1.0-alpha.29.zip",
-      "sha256": "93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17",
-      "size_bytes": 7210030,
+      "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.31/reims.coherence-0.1.0-alpha.31.zip",
+      "sha256": "a9b08d1ff3df5262a0ca9344cbc211e67626b53336b5d4e58153d0709e775893",
+      "size_bytes": 7348188,
       "changelog": {
-        "zh-CN": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.29.zip` - SHA-256: `93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17`",
-        "en-US": "Automated build with prebuilt universal macOS agent (arm64 + x86_64). - Package: `reims.coherence-0.1.0-alpha.29.zip` - SHA-256: `93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17`"
+        "zh-CN": "在 macOS 终端里点右键时，菜单有时会被一张上下带黑边的终端缩略图盖住。现在，如果主窗口画面已经包含菜单，插件会跳过重复的整窗画面。鼠标悬停和点击都落在原菜单上。独立弹窗收到自己的画面后才显示，避免打开时闪出黑框。 本次修复只改动 Windows 端。内置的 macOS 助手仍为 `0.1.21`，支持 arm64 和 x86_64。已使用该版本助手的用户只需更新 Windows 插件。 - [reims.coherence-0.1.0-alpha.31.zip](...",
+        "en-US": "在 macOS 终端里点右键时，菜单有时会被一张上下带黑边的终端缩略图盖住。现在，如果主窗口画面已经包含菜单，插件会跳过重复的整窗画面。鼠标悬停和点击都落在原菜单上。独立弹窗收到自己的画面后才显示，避免打开时闪出黑框。 本次修复只改动 Windows 端。内置的 macOS 助手仍为 `0.1.21`，支持 arm64 和 x86_64。已使用该版本助手的用户只需更新 Windows 插件。 - [reims.coherence-0.1.0-alpha.31.zip](..."
       },
       "releases": [
+        {
+          "version": "0.1.0-alpha.31",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.31/reims.coherence-0.1.0-alpha.31.zip",
+          "sha256": "a9b08d1ff3df5262a0ca9344cbc211e67626b53336b5d4e58153d0709e775893",
+          "size_bytes": 7348188,
+          "published_at": "2026-12-26T08:28:33Z",
+          "changelog": {
+            "zh-CN": "在 macOS 终端里点右键时，菜单有时会被一张上下带黑边的终端缩略图盖住。现在，如果主窗口画面已经包含菜单，插件会跳过重复的整窗画面。鼠标悬停和点击都落在原菜单上。独立弹窗收到自己的画面后才显示，避免打开时闪出黑框。 本次修复只改动 Windows 端。内置的 macOS 助手仍为 `0.1.21`，支持 arm64 和 x86_64。已使用该版本助手的用户只需更新 Windows 插件。 - [reims.coherence-0.1.0-alpha.31.zip](...",
+            "en-US": "在 macOS 终端里点右键时，菜单有时会被一张上下带黑边的终端缩略图盖住。现在，如果主窗口画面已经包含菜单，插件会跳过重复的整窗画面。鼠标悬停和点击都落在原菜单上。独立弹窗收到自己的画面后才显示，避免打开时闪出黑框。 本次修复只改动 Windows 端。内置的 macOS 助手仍为 `0.1.21`，支持 arm64 和 x86_64。已使用该版本助手的用户只需更新 Windows 插件。 - [reims.coherence-0.1.0-alpha.31.zip](..."
+          }
+        },
+        {
+          "version": "0.1.0-alpha.30",
+          "channel": "alpha",
+          "download_url": "https://github.com/reiasu2/reims-coherence/releases/download/v0.1.0-alpha.30/reims.coherence-0.1.0-alpha.30.zip",
+          "sha256": "d2099473104bf9749c0ccfba2cc951a7872c59637b5bc13203eeda6b4e381851",
+          "size_bytes": 7346004,
+          "published_at": "2026-12-26T05:26:29Z",
+          "changelog": {
+            "zh-CN": "修复 [#3](https://github.com/reiasu2/reims-coherence/issues/3) 中的窗口放大模糊问题。Windows 缩放为 125%、150% 或 175% 时，如果 macOS 传来的画面小于窗口，插件默认按原始像素居中显示，避免再次拉伸。鼠标落点和弹出菜单位置也会跟随实际画面。 如果 macOS 只提供 1× 画面，窗口可能比以前小。想让窗口更大并保留细节，可以在虚拟机中启用 HiDPI。也可以在插件设置中打开「允许放大低...",
+            "en-US": "修复 [#3](https://github.com/reiasu2/reims-coherence/issues/3) 中的窗口放大模糊问题。Windows 缩放为 125%、150% 或 175% 时，如果 macOS 传来的画面小于窗口，插件默认按原始像素居中显示，避免再次拉伸。鼠标落点和弹出菜单位置也会跟随实际画面。 如果 macOS 只提供 1× 画面，窗口可能比以前小。想让窗口更大并保留细节，可以在虚拟机中启用 HiDPI。也可以在插件设置中打开「允许放大低..."
+          }
+        },
         {
           "version": "0.1.0-alpha.29",
           "channel": "alpha",
@@ -1020,8 +1069,8 @@
         "desktop"
       ],
       "stars": 3,
-      "downloads": 1684,
-      "updated_at": "2026-12-24T04:49:43Z"
+      "downloads": 2326,
+      "updated_at": "2026-12-26T08:28:33Z"
     },
     {
       "id": "community.lang.ru-ru",
@@ -1075,8 +1124,64 @@
         "russian",
         "Русский"
       ],
-      "downloads": 72,
+      "downloads": 132,
       "updated_at": "2026-12-16T22:38:02Z"
+    },
+    {
+      "id": "community.lang.tr-tr",
+      "version": "1.0.0",
+      "name": {
+        "tr-TR": "Türkçe dil paketi"
+      },
+      "description": {
+        "tr-TR": "Reims-Go için Türkçe arayüz sağlar."
+      },
+      "publisher": "tbsagdic",
+      "license": "Apache-2.0",
+      "channel": "stable",
+      "trust": "community",
+      "kind": "locale",
+      "tier": "L1",
+      "icon": {
+        "tone": "sky",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/><line x1=\"3\" y1=\"12\" x2=\"21\" y2=\"12\"/></svg>"
+      },
+      "homepage": "https://github.com/tbsagdic/reims-go-lang-tr-tr",
+      "readme_url": "https://github.com/tbsagdic/reims-go-lang-tr-tr#readme",
+      "engines": {
+        "reims-go": ">=0.3.0",
+        "pluginApi": "^1.0.0"
+      },
+      "download_url": "https://github.com/tbsagdic/reims-go-lang-tr-tr/releases/download/v1.0.0/community.lang.tr-tr-1.0.0.zip",
+      "sha256": "580c4184c2b3bfa43fc0b32113dd7e943f5f8551d8caef97122b4a21cee3d151",
+      "size_bytes": 61625,
+      "changelog": {
+        "zh-CN": "Reims-Go için Türkçe (tr-TR) dil paketi. Reims-Go `778e6c4` sürümündeki 2113 metnin tamamını kapsar. Turkish (tr-TR) language pack for Reims-Go, covering all 2,113 strings at `778e6c4`. SHA-256: `580c4184c2b3bfa43fc0b32113dd7e943f5f8551d...",
+        "en-US": "Reims-Go için Türkçe (tr-TR) dil paketi. Reims-Go `778e6c4` sürümündeki 2113 metnin tamamını kapsar. Turkish (tr-TR) language pack for Reims-Go, covering all 2,113 strings at `778e6c4`. SHA-256: `580c4184c2b3bfa43fc0b32113dd7e943f5f8551d..."
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "download_url": "https://github.com/tbsagdic/reims-go-lang-tr-tr/releases/download/v1.0.0/community.lang.tr-tr-1.0.0.zip",
+          "sha256": "580c4184c2b3bfa43fc0b32113dd7e943f5f8551d8caef97122b4a21cee3d151",
+          "size_bytes": 61625,
+          "published_at": "2026-12-25T23:11:37Z",
+          "changelog": {
+            "zh-CN": "Reims-Go için Türkçe (tr-TR) dil paketi. Reims-Go `778e6c4` sürümündeki 2113 metnin tamamını kapsar. Turkish (tr-TR) language pack for Reims-Go, covering all 2,113 strings at `778e6c4`. SHA-256: `580c4184c2b3bfa43fc0b32113dd7e943f5f8551d...",
+            "en-US": "Reims-Go için Türkçe (tr-TR) dil paketi. Reims-Go `778e6c4` sürümündeki 2113 metnin tamamını kapsar. Turkish (tr-TR) language pack for Reims-Go, covering all 2,113 strings at `778e6c4`. SHA-256: `580c4184c2b3bfa43fc0b32113dd7e943f5f8551d..."
+          }
+        }
+      ],
+      "tags": [
+        "locale",
+        "i18n",
+        "tr-TR",
+        "turkish",
+        "language-pack"
+      ],
+      "downloads": 10,
+      "updated_at": "2026-12-25T23:11:37Z"
     },
     {
       "id": "community.tool.auto-snapshot",
@@ -1140,45 +1245,62 @@
         "automation"
       ],
       "stars": 1,
-      "downloads": 56,
+      "downloads": 138,
       "updated_at": "2026-12-13T00:53:41Z"
     },
     {
       "id": "instantr1chard.theme.cyberpunk",
-      "version": "0.0.7",
+      "version": "0.0.8",
       "name": {
         "zh-CN": "赛博朋克主题",
         "en-US": "CyberPunk Theme"
       },
       "description": {
-        "zh-CN": "夜之城霓虹视觉语言，明暗双主题，高对比度、低开销，完整适配 Reims-Go UI 契约。",
-        "en-US": "Night City neon-noir visual language with light and dark schemes, high contrast and low overhead, fully aligned with the Reims-Go UI Contract."
+        "zh-CN": "夜之城霓虹视觉语言，明暗双主题，高对比度、低开销，完整适配 Reims-Go UI 契约。更换壁纸：插件页 → 赛博朋克主题「···」→ 插件设置 →「选择自定义壁纸」，图片仅存本机并居中拉伸显示，无需手动调整位置。权限说明：ui:script 仅用于在主窗口背景层渲染所选图片，fs:pick 仅用于打开系统文件选择器并只读所选图片；不联网、不写文件、无常驻后台任务。",
+        "en-US": "Night City neon-noir visual language with light and dark schemes, high contrast and low overhead, fully aligned with the Reims-Go UI Contract. Change wallpaper: Plugins → CyberPunk Theme \"...\" → Plugin Settings → \"Choose Custom Wallpaper\"; the image stays on this device and is centered and stretched to the window. Permissions: ui:script only renders the chosen image in the background layer; fs:pick only opens the native file picker and reads the chosen image (read-only, no network, no background tasks)."
       },
       "publisher": "instant-R1chard",
       "license": "MIT",
       "channel": "stable",
       "trust": "community",
       "kind": "theme",
-      "tier": "L1",
+      "tier": "L4",
       "icon": {
         "tone": "amber",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\">\n  <path d=\"M3 4h18v4H3z\"/>\n  <path d=\"M5 12h14v8H5z\"/>\n  <path d=\"M9 16h6\"/>\n</svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\">\n  <path d=\"M3 8V3h5\"/>\n  <path d=\"M16 3h5v5\"/>\n  <path d=\"M21 16v5h-5\"/>\n  <path d=\"M8 21H3v-5\"/>\n  <path d=\"M12 5v3M12 16v3M5 12h3M16 12h3\"/>\n  <path d=\"M9 9h4l2 2v4h-4l-2-2z\"/>\n</svg>"
       },
       "homepage": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme",
       "readme_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme#readme",
       "engines": {
         "reims-go": ">=0.3.1-alpha.0",
         "pluginApi": ">=1.3.0",
-        "uiApi": ">=2.2.0"
+        "uiApi": ">=2.2.0",
+        "bridgeApi": ">=1.0.0"
       },
-      "download_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme/releases/download/v0.0.7/reims-go-cyberpunk-theme-v0.0.7.zip",
-      "sha256": "cad637141b0bda635a74e2ce9fa142ed04564b7f7bf125e32b9b2f8f18cb8a73",
-      "size_bytes": 11765,
+      "permissions": [
+        "ui:script",
+        "fs:pick"
+      ],
+      "download_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme/releases/download/v0.0.8/reims-go-cyberpunk-theme-v0.0.8.zip",
+      "sha256": "0770e4ad67eef1a7bac1582c263731a4b336ad5fba6e093519990052667c1b84",
+      "size_bytes": 48955,
       "changelog": {
-        "zh-CN": "CyberPunk L1 theme v0.0.7 for Reims-Go. Light/dark schemes, 3 accent presets, custom wallpaper support (replace assets/wallpaper.jpg), UI Contract 2.2.0.",
-        "en-US": "CyberPunk L1 theme v0.0.7 for Reims-Go. Light/dark schemes, 3 accent presets, custom wallpaper support (replace assets/wallpaper.jpg), UI Contract 2.2.0."
+        "zh-CN": "- 「插件 → ··· → 插件设置 → 背景壁纸」面板：通过宿主原生文件选择器选取自定义壁纸（JPG / PNG / WebP / GIF，≤ 8MB），仅存本机 IndexedDB，不上传；支持「恢复占位图」。未启用本主题时显示引导并跳转「主题扩展」。 - 新增受限 `ui:script` 壁纸渲染器与明暗主题门控，`bridgeApi >= 1.0.0`，执行层级由 L1 升为 L4。 - 权限声明 `ui:script`（仅在主窗口背景层渲染所选图片）与 `fs...",
+        "en-US": "- 「插件 → ··· → 插件设置 → 背景壁纸」面板：通过宿主原生文件选择器选取自定义壁纸（JPG / PNG / WebP / GIF，≤ 8MB），仅存本机 IndexedDB，不上传；支持「恢复占位图」。未启用本主题时显示引导并跳转「主题扩展」。 - 新增受限 `ui:script` 壁纸渲染器与明暗主题门控，`bridgeApi >= 1.0.0`，执行层级由 L1 升为 L4。 - 权限声明 `ui:script`（仅在主窗口背景层渲染所选图片）与 `fs..."
       },
       "releases": [
+        {
+          "version": "0.0.8",
+          "channel": "stable",
+          "download_url": "https://github.com/9thChasingWindGirl/reims-go-cyberpunk-theme/releases/download/v0.0.8/reims-go-cyberpunk-theme-v0.0.8.zip",
+          "sha256": "0770e4ad67eef1a7bac1582c263731a4b336ad5fba6e093519990052667c1b84",
+          "size_bytes": 48955,
+          "published_at": "2026-12-24T19:53:36Z",
+          "changelog": {
+            "zh-CN": "- 「插件 → ··· → 插件设置 → 背景壁纸」面板：通过宿主原生文件选择器选取自定义壁纸（JPG / PNG / WebP / GIF，≤ 8MB），仅存本机 IndexedDB，不上传；支持「恢复占位图」。未启用本主题时显示引导并跳转「主题扩展」。 - 新增受限 `ui:script` 壁纸渲染器与明暗主题门控，`bridgeApi >= 1.0.0`，执行层级由 L1 升为 L4。 - 权限声明 `ui:script`（仅在主窗口背景层渲染所选图片）与 `fs...",
+            "en-US": "- 「插件 → ··· → 插件设置 → 背景壁纸」面板：通过宿主原生文件选择器选取自定义壁纸（JPG / PNG / WebP / GIF，≤ 8MB），仅存本机 IndexedDB，不上传；支持「恢复占位图」。未启用本主题时显示引导并跳转「主题扩展」。 - 新增受限 `ui:script` 壁纸渲染器与明暗主题门控，`bridgeApi >= 1.0.0`，执行层级由 L1 升为 L4。 - 权限声明 `ui:script`（仅在主窗口背景层渲染所选图片）与 `fs..."
+          }
+        },
         {
           "version": "0.0.7",
           "channel": "stable",
@@ -1199,8 +1321,8 @@
         "light",
         "赛博朋克"
       ],
-      "downloads": 4,
-      "updated_at": "2026-12-23T15:56:43Z"
+      "downloads": 186,
+      "updated_at": "2026-12-24T19:53:36Z"
     },
     {
       "id": "opencore.assets",
@@ -1272,8 +1394,182 @@
         "download",
         "mirror"
       ],
-      "downloads": 6,
+      "downloads": 174,
       "updated_at": "2026-12-24T13:59:07Z"
+    },
+    {
+      "id": "community.lang.fa-ir",
+      "version": "0.1.0-alpha.1",
+      "name": {
+        "zh-CN": "波斯语语言包",
+        "en-US": "Persian Language Pack",
+        "fa-IR": "بسته زبان فارسی"
+      },
+      "description": {
+        "zh-CN": "为 Reims-Go 提供波斯语界面翻译，未覆盖条目回退到英文。",
+        "en-US": "Persian UI translations for Reims-Go; uncovered entries fall back to English.",
+        "fa-IR": "ترجمه رابط کاربری فارسی برای Reims-Go؛ موارد ترجمه‌نشده به انگلیسی برمی‌گردند."
+      },
+      "publisher": "XiaoLiu-Builder",
+      "license": "Apache-2.0",
+      "channel": "alpha",
+      "trust": "community",
+      "kind": "locale",
+      "tier": "L1",
+      "icon": {
+        "tone": "sky",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"9\"/>\n  <path d=\"M3 12h18\"/>\n  <path d=\"M12 3a13.5 13.5 0 0 1 0 18\"/>\n  <path d=\"M12 3a13.5 13.5 0 0 0 0 18\"/>\n</svg>"
+      },
+      "homepage": "https://github.com/XiaoLiu-Builder/reims-lang-fa-ir",
+      "readme_url": "https://github.com/XiaoLiu-Builder/reims-lang-fa-ir#readme",
+      "engines": {
+        "pluginApi": "^1.3.0",
+        "uiApi": "^2.0.0"
+      },
+      "download_url": "https://github.com/XiaoLiu-Builder/reims-lang-fa-ir/releases/download/v0.1.0-alpha.1/community.lang.fa-ir-0.1.0-alpha.1.zip",
+      "sha256": "e2866f2c9bf3d7223977ad35f1804a77454d75b8a7c94f2508e20bcc9c38deab",
+      "size_bytes": 7445,
+      "changelog": {
+        "zh-CN": "Persian (fa-IR) locale pack for Reims-Go. Alpha release; untranslated keys fall back to en-US.",
+        "en-US": "Persian (fa-IR) locale pack for Reims-Go. Alpha release; untranslated keys fall back to en-US."
+      },
+      "releases": [
+        {
+          "version": "0.1.0-alpha.1",
+          "channel": "alpha",
+          "download_url": "https://github.com/XiaoLiu-Builder/reims-lang-fa-ir/releases/download/v0.1.0-alpha.1/community.lang.fa-ir-0.1.0-alpha.1.zip",
+          "sha256": "e2866f2c9bf3d7223977ad35f1804a77454d75b8a7c94f2508e20bcc9c38deab",
+          "size_bytes": 7445,
+          "published_at": "2026-12-24T11:23:30Z",
+          "changelog": {
+            "zh-CN": "Persian (fa-IR) locale pack for Reims-Go. Alpha release; untranslated keys fall back to en-US.",
+            "en-US": "Persian (fa-IR) locale pack for Reims-Go. Alpha release; untranslated keys fall back to en-US."
+          }
+        }
+      ],
+      "tags": [
+        "locale",
+        "i18n",
+        "fa-IR",
+        "persian",
+        "فارسی"
+      ],
+      "downloads": 10,
+      "updated_at": "2026-12-24T11:23:30Z"
+    },
+    {
+      "id": "community.theme.aurora-ink",
+      "version": "0.1.0-alpha.1",
+      "name": {
+        "zh-CN": "极光墨韵",
+        "en-US": "Aurora Ink"
+      },
+      "description": {
+        "zh-CN": "偏墨色的极光配色主题，明暗双主题，附紫藤、青竹、樱雾三套强调色，纯令牌声明式，不含脚本。",
+        "en-US": "An aurora-tinted ink theme with light and dark appearances, plus violet, teal, and rose accent schemes. Token-only, no script."
+      },
+      "publisher": "XiaoLiu-Builder",
+      "license": "Apache-2.0",
+      "channel": "alpha",
+      "trust": "community",
+      "kind": "theme",
+      "tier": "L1",
+      "icon": {
+        "tone": "purple",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/>\n  <path d=\"M3 12h18\"/>\n  <path d=\"M12 3v18\"/>\n</svg>"
+      },
+      "homepage": "https://github.com/XiaoLiu-Builder/reims-theme-aurora-ink",
+      "readme_url": "https://github.com/XiaoLiu-Builder/reims-theme-aurora-ink#readme",
+      "engines": {
+        "pluginApi": "^1.3.0",
+        "uiApi": "^2.0.0"
+      },
+      "download_url": "https://github.com/XiaoLiu-Builder/reims-theme-aurora-ink/releases/download/v0.1.0-alpha.1/community.theme.aurora-ink-0.1.0-alpha.1.zip",
+      "sha256": "2919b10ad74c73ec7df70efd8ae79fbdcec1305d4a8a778de66d5c31a82696e5",
+      "size_bytes": 6828,
+      "changelog": {
+        "zh-CN": "Aurora Ink dark theme for Reims-Go. Alpha release, CSS token only, no injected scripts.",
+        "en-US": "Aurora Ink dark theme for Reims-Go. Alpha release, CSS token only, no injected scripts."
+      },
+      "releases": [
+        {
+          "version": "0.1.0-alpha.1",
+          "channel": "alpha",
+          "download_url": "https://github.com/XiaoLiu-Builder/reims-theme-aurora-ink/releases/download/v0.1.0-alpha.1/community.theme.aurora-ink-0.1.0-alpha.1.zip",
+          "sha256": "2919b10ad74c73ec7df70efd8ae79fbdcec1305d4a8a778de66d5c31a82696e5",
+          "size_bytes": 6828,
+          "published_at": "2026-12-24T11:23:32Z",
+          "changelog": {
+            "zh-CN": "Aurora Ink dark theme for Reims-Go. Alpha release, CSS token only, no injected scripts.",
+            "en-US": "Aurora Ink dark theme for Reims-Go. Alpha release, CSS token only, no injected scripts."
+          }
+        }
+      ],
+      "tags": [
+        "theme",
+        "aurora",
+        "ink",
+        "dark",
+        "color"
+      ],
+      "downloads": 11,
+      "updated_at": "2026-12-24T11:23:32Z"
+    },
+    {
+      "id": "community.tool.vm-inspector",
+      "version": "0.1.0-alpha.1",
+      "name": {
+        "zh-CN": "虚拟机体检工具",
+        "en-US": "VM Inspector"
+      },
+      "description": {
+        "zh-CN": "只读的虚拟机状态体检工具：汇总当前跟踪到的虚拟机数量与运行状态，并可查看单台虚拟机的最近事件记录。",
+        "en-US": "A read-only VM health inspector: summarizes tracked VMs and their running state, and shows the latest event record for one VM."
+      },
+      "publisher": "XiaoLiu-Builder",
+      "license": "Apache-2.0",
+      "channel": "alpha",
+      "trust": "community",
+      "kind": "tool",
+      "tier": "L3",
+      "icon": {
+        "tone": "indigo",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\r\n  <path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z\"/>\r\n  <circle cx=\"12\" cy=\"12\" r=\"2.6\"/>\r\n</svg>"
+      },
+      "homepage": "https://github.com/XiaoLiu-Builder/reims-tool-vm-inspector",
+      "readme_url": "https://github.com/XiaoLiu-Builder/reims-tool-vm-inspector#readme",
+      "engines": {
+        "pluginApi": "^1.3.0"
+      },
+      "platforms": [
+        "windows-x64"
+      ],
+      "permissions": [
+        "vm:read",
+        "ui:notify"
+      ],
+      "download_url": "https://github.com/XiaoLiu-Builder/reims-tool-vm-inspector/releases/download/v0.1.0-alpha.1/community.tool.vm-inspector-0.1.0-alpha.1.zip",
+      "sha256": "33f1a108b246b6611bb3df6465debd8d8e5ecf2ec490cdbcd9186b8bbf61479d",
+      "size_bytes": 1925135,
+      "releases": [
+        {
+          "version": "0.1.0-alpha.1",
+          "channel": "alpha",
+          "download_url": "https://github.com/XiaoLiu-Builder/reims-tool-vm-inspector/releases/download/v0.1.0-alpha.1/community.tool.vm-inspector-0.1.0-alpha.1.zip",
+          "sha256": "33f1a108b246b6611bb3df6465debd8d8e5ecf2ec490cdbcd9186b8bbf61479d",
+          "size_bytes": 1925135,
+          "published_at": "2026-12-24T11:23:38Z"
+        }
+      ],
+      "tags": [
+        "vm",
+        "inspector",
+        "diagnostics",
+        "read-only",
+        "status"
+      ],
+      "downloads": 10,
+      "updated_at": "2026-12-24T11:23:38Z"
     }
   ],
   "withdrawn": []

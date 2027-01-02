@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T14:20:21.305Z",
-  "plugin_count": 17,
+  "updated_at": "2027-01-02T11:11:56.741Z",
+  "plugin_count": 21,
   "withdrawn_count": 0,
   "entries": [
     {
@@ -54,9 +54,9 @@
     },
     {
       "id": "yfl520.theme.wallpaper-studio",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "channel": "stable",
-      "sha256": "f2af730f8701964e3becbdf826cba112b9b38f76f146b02ca00cf0db82a0000d"
+      "sha256": "2948856dce176f0706b56f96222b5b5a15cc7805bb9e135cbc196d9078982e7a"
     },
     {
       "id": "reimscommunity.usb-passthrough",
@@ -72,21 +72,27 @@
     },
     {
       "id": "reims.goldengate",
-      "version": "0.1.0-alpha.10",
+      "version": "0.1.0-alpha.13",
       "channel": "alpha",
-      "sha256": "1bd81d80112217b46feb9418f3ed528b44cdd39a532046a630062e99b66ea20b"
+      "sha256": "29267f856c128beec4a7a09dc7ef0a2cfa4c60b97ce21345a274df401d50baf1"
     },
     {
       "id": "reims.coherence",
-      "version": "0.1.0-alpha.29",
+      "version": "0.1.0-alpha.31",
       "channel": "alpha",
-      "sha256": "93f7fe965c6169767e009ce49e9a4015d6ea586be799a2284beb3b5bbc5d2e17"
+      "sha256": "a9b08d1ff3df5262a0ca9344cbc211e67626b53336b5d4e58153d0709e775893"
     },
     {
       "id": "community.lang.ru-ru",
       "version": "0.1.0",
       "channel": "stable",
       "sha256": "31db23f9b3ca8c7ad2d23f8345a819a05cffb4da43a89e737481fb4d442e1425"
+    },
+    {
+      "id": "community.lang.tr-tr",
+      "version": "1.0.0",
+      "channel": "stable",
+      "sha256": "580c4184c2b3bfa43fc0b32113dd7e943f5f8551d8caef97122b4a21cee3d151"
     },
     {
       "id": "community.tool.auto-snapshot",
@@ -96,15 +102,33 @@
     },
     {
       "id": "instantr1chard.theme.cyberpunk",
-      "version": "0.0.7",
+      "version": "0.0.8",
       "channel": "stable",
-      "sha256": "cad637141b0bda635a74e2ce9fa142ed04564b7f7bf125e32b9b2f8f18cb8a73"
+      "sha256": "0770e4ad67eef1a7bac1582c263731a4b336ad5fba6e093519990052667c1b84"
     },
     {
       "id": "opencore.assets",
       "version": "1.0.4",
       "channel": "stable",
       "sha256": "ebc141c77d55cd3f2e5d4a966bdb29828f730dd3c5b0aba225f26b1928372435"
+    },
+    {
+      "id": "community.lang.fa-ir",
+      "version": "0.1.0-alpha.1",
+      "channel": "alpha",
+      "sha256": "e2866f2c9bf3d7223977ad35f1804a77454d75b8a7c94f2508e20bcc9c38deab"
+    },
+    {
+      "id": "community.theme.aurora-ink",
+      "version": "0.1.0-alpha.1",
+      "channel": "alpha",
+      "sha256": "2919b10ad74c73ec7df70efd8ae79fbdcec1305d4a8a778de66d5c31a82696e5"
+    },
+    {
+      "id": "community.tool.vm-inspector",
+      "version": "0.1.0-alpha.1",
+      "channel": "alpha",
+      "sha256": "33f1a108b246b6611bb3df6465debd8d8e5ecf2ec490cdbcd9186b8bbf61479d"
     }
   ]
 }
